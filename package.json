@@ -1,0 +1,1 @@
+{"description":"Tiny Robot Coffee Buddy — a deterministic program that draws the cutest tiny robot holding a cup of coffee, for make.fun's Tiny Robot Coffee Buddy Art Jam.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"tiny-robot-coffee-buddy","private":true,"scripts":{"draw":"node main.ts","start":"node main.ts"},"type":"module","version":"1.0.0"}
